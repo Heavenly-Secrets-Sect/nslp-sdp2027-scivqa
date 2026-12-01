@@ -1,0 +1,6 @@
+numpy
+sentence-transformers
+transformers
+torch
+pillow
+huggingface_hub
