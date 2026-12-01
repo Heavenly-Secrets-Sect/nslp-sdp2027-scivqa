@@ -1,5 +1,5 @@
 # STATUS: nslp-sdp2027-scivqa
-Last updated: 2026-12-02. Update this file at the end of every working session.
+Last updated: 2026-12-02. Update this file at the end of every working session. Research details: RESEARCH.md.
 
 ## Task
 - NSLP-SDP 2027 SciVQA (subtask 1 first): https://nfdi4ds.github.io/nslp-sdp-2027/docs/scivqa_shared_task.html
@@ -11,7 +11,7 @@ Last updated: 2026-12-02. Update this file at the end of every working session.
 
 ## Current state
 - Phase: Khởi động (not started; data downloaded)
-- Not started; data is public and downloaded. Registration needs approval, so register early.
+- Not started; data downloaded and inspected (see RESEARCH.md): 25% of questions have no evidence; test has no labels. Registration needs approval.
 - Numbers: SciVQA 2025 (different task): 7 teams submitted; best average F1 ~0.86.
 
 ## Next step
